@@ -1,0 +1,6 @@
+{
+  "name": "Gas Tax Invoice Billing Machine",
+  "description": "Billing machine and tax invoice calculator for Shree Krishna Gas Suppliers, with automatic 13% VAT back-calculation, client records, and print support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
